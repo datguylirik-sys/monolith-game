@@ -17,3 +17,6 @@ Everybody needs the same version of the game to play together. You need Windows 
 This is a test build. Controls and tips are in `HOW TO PLAY.txt` inside the ZIP.
 
 Made with Unreal Engine. Unreal is a trademark or registered trademark of Epic Games, Inc.
+
+---
+Linux Support coming soon.
